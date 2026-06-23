@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TechLoja 2.0</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="stylesheet" 
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+
+
+<body class="bg-slate-100">
+
+
+<header class="bg-white shadow-sm">
+
+<div class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+
+
+<div class="flex items-center gap-2">
+
+<h1 class="text-2xl font-bold text-blue-600">
+TechLoja
+</h1>
+
+
+<span class="bg-emerald-500 text-white px-2 py-1 rounded-full text-xs">
+2.0
+</span>
+
+
+</div>
+
+
+
+<div class="flex items-center gap-4">
+
+
+<button onclick="alternarTema()" 
+class="text-xl text-slate-600">
+
+<i class="fa-solid fa-moon"></i>
+
+</button>
+
+
+
+<button onclick="mostrarCarrinho()"
+class="flex items-center gap-2 text-blue-600">
+
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+
+<span id="contador-carrinho"
+class="bg-red-500 text-white rounded-full w-5 h-5 text-xs flex items-center justify-center">
+
+0
+
+</span>
+
+
+</button>
+
+
+
+</div>
+
+
+</div>
+
+</header>
+
+
+
+
+<main class="max-w-6xl mx-auto px-6 py-8">
+
+
+
+<input
+
+id="busca"
+
+type="text"
+
+placeholder="Buscar produtos..."
+
+onkeyup="filtrarProdutos()"
+
+class="w-full p-4 border rounded-xl"
+
+
+
+>
+
+
+
+<select
+
+id="categoria"
+
+onchange="filtrarProdutos()"
+
+class="mt-4 w-full p-4 border rounded-xl"
+
+
+>
+
+
+<option value="">
+Todas categorias
+</option>
+
+
+<option>
+Notebooks
+</option>
+
+
+<option>
+Acessórios
+</option>
+
+
+<option>
+Sustentáveis
+</option>
+
+
+</select>
+
+
+
+
+
+<div id="product-grid"
+
+class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6">
+
+
+</div>
+
+
+
+</main>
+
+
+
+
+
+
+<div id="modal-carrinho"
+
+class="hidden fixed inset-0 bg-black/60 flex items-center justify-center z-50">
+
+
+<div onclick="event.stopPropagation()"
+
+class="bg-white rounded-3xl max-w-md w-full p-6">
+
+
+
+<div class="flex justify-between mb-4">
+
+
+<h2 class="text-xl font-bold">
+
+Carrinho
+
+</h2>
+
+
+
+<button onclick="fecharCarrinho()">
+
+X
+
+</button>
+
+
+</div>
+
+
+
+<div id="carrinho-itens"
+class="space-y-4">
+
+
+</div>
+
+
+
+
+<div class="border-t mt-5 pt-5">
+
+
+<div class="flex justify-between font-bold text-xl">
+
+
+<span>
+Total
+</span>
+
+
+<span id="carrinho-total">
+R$ 0,00
+</span>
+
+
+</div>
+
+
+
+<button onclick="finalizarCompra()"
+
+class="mt-4 w-full bg-emerald-600 text-white py-3 rounded-xl">
+
+Finalizar Compra
+
+</button>
+
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>

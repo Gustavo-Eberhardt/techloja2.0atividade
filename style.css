@@ -1,0 +1,56 @@
+.card{
+
+transition:0.3s;
+
+}
+
+
+
+.card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 20px 25px -5px rgb(0 0 0 /0.1);
+
+}
+
+
+
+
+
+.dark{
+
+background:#0f172a;
+
+color:white;
+
+}
+
+
+
+.dark header{
+
+background:#1e293b;
+
+}
+
+
+
+.dark .card{
+
+background:#1e293b !important;
+
+color:white;
+
+}
+
+
+
+.dark input,
+.dark select{
+
+background:#334155;
+
+color:white;
+
+}
